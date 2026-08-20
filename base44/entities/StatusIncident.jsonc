@@ -1,0 +1,39 @@
+{
+  "name": "StatusIncident",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "service_slug": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "investigating",
+        "identified",
+        "monitoring",
+        "resolved"
+      ],
+      "default": "investigating"
+    },
+    "message": {
+      "type": "string"
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "minor",
+        "major",
+        "critical"
+      ],
+      "default": "minor"
+    }
+  },
+  "required": [
+    "title",
+    "status",
+    "message"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Payment",
+  "type": "object",
+  "properties": {
+    "amount": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "paid",
+        "failed",
+        "refunded"
+      ],
+      "default": "pending"
+    },
+    "method": {
+      "type": "string",
+      "enum": [
+        "razorpay",
+        "stripe",
+        "upi",
+        "test"
+      ],
+      "default": "test"
+    },
+    "transaction_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "amount",
+    "status"
+  ]
+}

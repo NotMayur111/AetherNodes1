@@ -1,0 +1,34 @@
+{
+  "name": "FAQ",
+  "type": "object",
+  "properties": {
+    "question": {
+      "type": "string"
+    },
+    "answer": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "billing",
+        "minecraft",
+        "server_setup",
+        "migration",
+        "security",
+        "account",
+        "refunds"
+      ],
+      "default": "general"
+    },
+    "display_order": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "question",
+    "answer",
+    "category"
+  ]
+}

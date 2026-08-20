@@ -1,0 +1,16 @@
+{
+  "name": "TicketMessage",
+  "type": "object",
+  "properties": {
+    "message": {
+      "type": "string"
+    },
+    "is_staff": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "message"
+  ]
+}

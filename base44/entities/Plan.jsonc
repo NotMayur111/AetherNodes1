@@ -1,0 +1,62 @@
+{
+  "name": "Plan",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "product_slug": {
+      "type": "string"
+    },
+    "monthly_price": {
+      "type": "number"
+    },
+    "yearly_price": {
+      "type": "number"
+    },
+    "ram": {
+      "type": "string"
+    },
+    "cpu": {
+      "type": "string"
+    },
+    "storage": {
+      "type": "string"
+    },
+    "backups": {
+      "type": "number"
+    },
+    "databases": {
+      "type": "number"
+    },
+    "player_slots": {
+      "type": "string"
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    },
+    "popular": {
+      "type": "boolean",
+      "default": false
+    },
+    "display_order": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "name",
+    "product_slug",
+    "monthly_price",
+    "ram",
+    "cpu",
+    "storage"
+  ]
+}

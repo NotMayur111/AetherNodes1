@@ -1,0 +1,40 @@
+{
+  "name": "HomepageSetting",
+  "type": "object",
+  "properties": {
+    "badge": {
+      "type": "string"
+    },
+    "hero_title": {
+      "type": "string"
+    },
+    "hero_description": {
+      "type": "string"
+    },
+    "cta_primary": {
+      "type": "string"
+    },
+    "cta_secondary": {
+      "type": "string"
+    },
+    "stat_servers_online": {
+      "type": "string"
+    },
+    "stat_uptime": {
+      "type": "string"
+    },
+    "stat_ddos": {
+      "type": "string"
+    },
+    "stat_deployment": {
+      "type": "string"
+    },
+    "feature_strip_title": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "hero_title",
+    "hero_description"
+  ]
+}

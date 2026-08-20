@@ -1,0 +1,39 @@
+{
+  "name": "Invoice",
+  "type": "object",
+  "properties": {
+    "invoice_number": {
+      "type": "string"
+    },
+    "subtotal": {
+      "type": "number"
+    },
+    "tax": {
+      "type": "number"
+    },
+    "total": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "paid",
+        "failed",
+        "refunded"
+      ],
+      "default": "pending"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "plan_name": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "invoice_number",
+    "total",
+    "status"
+  ]
+}

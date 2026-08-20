@@ -1,0 +1,32 @@
+{
+  "name": "SiteSetting",
+  "type": "object",
+  "properties": {
+    "site_name": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "support_email": {
+      "type": "string"
+    },
+    "discord_url": {
+      "type": "string"
+    },
+    "business_hours": {
+      "type": "string"
+    },
+    "demo_mode": {
+      "type": "boolean",
+      "default": true
+    },
+    "footer_note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "site_name",
+    "tagline"
+  ]
+}

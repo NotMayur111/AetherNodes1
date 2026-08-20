@@ -1,0 +1,57 @@
+{
+  "name": "Server",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "product_slug": {
+      "type": "string"
+    },
+    "plan_name": {
+      "type": "string"
+    },
+    "location_slug": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "running",
+        "stopped",
+        "starting",
+        "stopping",
+        "installing",
+        "suspended"
+      ],
+      "default": "stopped"
+    },
+    "ip_address": {
+      "type": "string"
+    },
+    "billing_period": {
+      "type": "string",
+      "enum": [
+        "monthly",
+        "yearly"
+      ],
+      "default": "monthly"
+    },
+    "expiry_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "console_lines": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "name",
+    "product_slug",
+    "plan_name",
+    "location_slug"
+  ]
+}
